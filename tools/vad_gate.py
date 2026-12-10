@@ -39,7 +39,7 @@ class GitHub:
             raise ValueError("A GitHub token is required; never put it in PR data")
 
     def request(self, path, data=None):
-        url = "https://api.github.com/graphql" if path == "graphql" else "https://api.github.com/repos/" + self.repository + "/" + path
+        url = "https://api.github.com/graphql" if path == "graphql" else "https://api.github.com/repos/" + self.repository + ("/" + path if path else "")
         request = Request(url,
             data=None if data is None else json.dumps(data).encode(),
             headers={"Authorization": "Bearer " + self.token,

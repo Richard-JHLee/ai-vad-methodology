@@ -7,6 +7,7 @@ from pathlib import Path
 import subprocess
 import tempfile
 import unittest
+from unittest.mock import patch
 
 
 SCRIPT = Path(__file__).resolve().parents[1] / "tools" / "vad_gate.py"
@@ -14,6 +15,18 @@ spec = importlib.util.spec_from_file_location("vad_gate", SCRIPT)
 gate = importlib.util.module_from_spec(spec)
 spec.loader.exec_module(gate)
 vad = gate.vad
+
+
+class GitHubRequests(unittest.TestCase):
+    def test_api_urls_do_not_add_a_root_trailing_slash(self):
+        with patch.dict(gate.os.environ, {"GITHUB_TOKEN": "fixture"}), patch.object(gate, "urlopen") as send:
+            send.return_value.__enter__.return_value.read.return_value = b"{}"
+            api = gate.GitHub("example/project")
+            for path, expected in (("", "https://api.github.com/repos/example/project"),
+                                   ("pulls/7", "https://api.github.com/repos/example/project/pulls/7"),
+                                   ("graphql", "https://api.github.com/graphql")):
+                api.request(path)
+                self.assertEqual(send.call_args[0][0].full_url, expected)
 
 
 class FakeGitHub:
