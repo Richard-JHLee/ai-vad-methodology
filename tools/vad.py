@@ -179,12 +179,12 @@ def context(root, plan):
     return digest({"source": source_snapshot(root), "plan": plan})
 
 
-def assess(document, current):
+def assess(document, current, *, authenticated_review=False):
     plan = document["plan"]
     errors = plan_errors(plan)
     if errors:
         return errors
-    if plan["risk"] in ("High", "Critical"):
+    if plan["risk"] == "Critical" or (plan["risk"] == "High" and not authenticated_review):
         errors.append("High/Critical merge approval requires external review; unsupported in this MVP")
     for name in plan["checks"]:
         history = [item for item in document["results"] if item["check"] == name]

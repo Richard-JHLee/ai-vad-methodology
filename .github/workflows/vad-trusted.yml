@@ -1,0 +1,100 @@
+name: Trusted VAD gate
+
+on:
+  workflow_run:
+    workflows: [CLI tests]
+    types: [completed]
+  issue_comment:
+    types: [created, edited, deleted]
+  workflow_dispatch:
+    inputs:
+      pr_number:
+        description: Open PR to verify with the default-branch checker
+        required: true
+        type: number
+
+permissions:
+  contents: read
+  pull-requests: read
+  issues: read
+  actions: read
+
+jobs:
+  discover:
+    if: github.event_name != 'issue_comment' || github.event.issue.pull_request
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    outputs:
+      pr_number: ${{ steps.find.outputs.pr_number }}
+    env:
+      PYTHONDONTWRITEBYTECODE: '1'
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+        with:
+          ref: ${{ github.workflow_sha }}
+          path: trusted
+          persist-credentials: false
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7
+        with:
+          python-version: '3.13'
+      - name: Discover the current PR from GitHub metadata
+        id: find
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        shell: bash
+        run: |
+          mkdir -p "$RUNNER_TEMP/vad-discovery"
+          python3 -I "$GITHUB_WORKSPACE/trusted/tools/vad_gate.py" \
+            --repository "$GITHUB_REPOSITORY" --event "$GITHUB_EVENT_PATH" \
+            --output-dir "$RUNNER_TEMP/vad-discovery" --discover-only \
+            > "$RUNNER_TEMP/vad-discovery/stdout.json"
+  trusted:
+    needs: discover
+    if: needs.discover.outputs.pr_number != ''
+    concurrency:
+      group: vad-auth-pr-${{ needs.discover.outputs.pr_number }}
+      cancel-in-progress: true
+    permissions:
+      contents: read
+      pull-requests: read
+      issues: read
+      actions: read
+      statuses: write
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    env:
+      PYTHONDONTWRITEBYTECODE: '1'
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+        with:
+          ref: ${{ github.workflow_sha }}
+          path: trusted
+          persist-credentials: false
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7
+        with:
+          python-version: '3.13'
+      - name: Inspect PR objects and authenticated approval
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+          PR_NUMBER: ${{ needs.discover.outputs.pr_number }}
+        shell: bash
+        run: |
+          mkdir -p "$RUNNER_TEMP/vad-trusted"
+          python3 -I "$GITHUB_WORKSPACE/trusted/tools/vad_gate.py" \
+            --repository "$GITHUB_REPOSITORY" --pr "$PR_NUMBER" \
+            --output-dir "$RUNNER_TEMP/vad-trusted" --publish \
+            > "$RUNNER_TEMP/vad-trusted/stdout.json"
+      - name: Publish trusted report
+        if: always()
+        shell: bash
+        run: |
+          if [ -f "$RUNNER_TEMP/vad-trusted/report.md" ]; then
+            cat "$RUNNER_TEMP/vad-trusted/report.md" >> "$GITHUB_STEP_SUMMARY"
+          fi
+      - name: Preserve trusted evidence
+        if: always()
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: vad-authenticated-report
+          path: ${{ runner.temp }}/vad-trusted/
+          retention-days: 30

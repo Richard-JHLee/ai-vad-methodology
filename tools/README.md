@@ -3,6 +3,9 @@
 A dependency-free reference implementation of the proposed
 [verification decisions](../rfcs/0003-verification-decisions.md).
 See the [architecture and development plan (Korean)](../docs/vad-cli-plan.md).
+For PR checker isolation and GitHub-authenticated approval evidence, see
+[trusted gate design and rollout](../docs/trusted-gate-plan.md). Local `approve`
+records alone are not an authentication source for that gate.
 
 Requires Python 3.9+ and Git on your PATH, with at least one commit in the target
 repository. No installation, server, account, or network connection is needed.
