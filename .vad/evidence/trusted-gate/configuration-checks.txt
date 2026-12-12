@@ -1,0 +1,1 @@
+PASS: Python 3.9 syntax; all 3 workflow YAML files (Ruby Psych); 112 local Markdown links; git diff --check. Trusted worker pins github.workflow_sha, never checks out candidate code, and grants statuses write only to the trusted job. API read scopes: contents, pull-requests, issues, actions. Existing protection remains unchanged during bootstrap.

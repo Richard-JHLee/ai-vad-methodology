@@ -1,0 +1,55 @@
+python3: warning: confstr() failed with code 5: couldn't get path of DARWIN_USER_TEMP_DIR; using /tmp instead
+test_all_result_states (test_vad.VadCLI) ... ok
+test_atomic_replace_failure_preserves_original_and_cleans_temporary (test_vad.VadCLI) ... ok
+test_blank_reasons_and_missing_attestation_are_rejected (test_vad.VadCLI) ... ok
+test_changes_directory_symlink_is_rejected (test_vad.VadCLI) ... ok
+test_check_distinguishes_input_errors_from_not_ready (test_vad.VadCLI) ... ok
+test_check_rejects_stale_source_and_plan (test_vad.VadCLI) ... ok
+test_check_rejects_storage_symlinks_and_unresolved_git_state (test_vad.VadCLI) ... ok
+test_check_requires_current_human_review_and_does_not_write (test_vad.VadCLI) ... ok
+test_check_returns_policy_failure_for_result_gaps_and_high_risk (test_vad.VadCLI) ... ok
+test_ci_selection_reads_pointer_and_rejects_invalid_values (test_vad.VadCLI) ... ok
+test_ci_selection_rejects_missing_file_and_symlinks (test_vad.VadCLI) ... ok
+test_ci_selection_validates_explicit_id_without_writing (test_vad.VadCLI) ... ok
+test_complete_flow_requires_human_review_and_preserves_history (test_vad.VadCLI) ... ok
+test_corrupt_and_unsupported_data_fail_without_overwriting (test_vad.VadCLI) ... ok
+test_draft_duplicate_and_no_data_loss (test_vad.VadCLI) ... ok
+test_high_and_critical_are_recordable_but_not_approvable (test_vad.VadCLI) ... ok
+test_identical_plan_import_preserves_current_approval (test_vad.VadCLI) ... ok
+test_invalid_plan_imports_preserve_record_bytes (test_vad.VadCLI) ... ok
+test_invalid_plan_shapes_fail_closed (test_vad.VadCLI) ... ok
+test_non_git_repository_and_missing_record_fail_cleanly (test_vad.VadCLI) ... ok
+test_plan_export_reads_draft_without_modifying_record (test_vad.VadCLI) ... ok
+test_plan_import_completes_draft_and_preserves_existing_history (test_vad.VadCLI) ... ok
+test_plan_import_respects_writer_lock_and_storage_symlinks (test_vad.VadCLI) ... ok
+test_record_symlink_and_existing_lock_preserve_data (test_vad.VadCLI) ... ok
+test_report_does_not_interpret_user_markdown (test_vad.VadCLI) ... ok
+test_report_explains_review_wait_and_stale_evidence_without_writing (test_vad.VadCLI) ... ok
+test_report_lists_draft_errors_and_keeps_untrusted_gaps_inert (test_vad.VadCLI) ... ok
+test_required_coverage_and_known_check_validation (test_vad.VadCLI) ... ok
+test_same_source_commit_and_vad_reports_do_not_invalidate_evidence (test_vad.VadCLI) ... ok
+test_source_and_plan_changes_invalidate_results (test_vad.VadCLI) ... ok
+test_storage_path_traversal_and_symlinks_are_rejected (test_vad.VadCLI) ... ok
+test_submodule_and_merge_conflicts_are_rejected (test_vad.VadCLI) ... ok
+test_untracked_files_deletions_and_executable_bit_change_context (test_vad.VadCLI) ... ok
+test_ambiguous_pr_head_is_rejected (test_vad_gate.TrustedGate) ... ok
+test_authenticated_admin_approves_exact_binding (test_vad_gate.TrustedGate) ... ok
+test_candidate_python_code_is_never_executed (test_vad_gate.TrustedGate) ... ok
+test_changed_record_cannot_reuse_approval (test_vad_gate.TrustedGate) ... ok
+test_critical_is_still_blocked_even_with_authentication (test_vad_gate.TrustedGate) ... ok
+test_current_maintainer_role_is_supported (test_vad_gate.TrustedGate) ... ok
+test_discovery_uses_verified_workflow_identity (test_vad_gate.TrustedGate) ... ok
+test_edited_deleted_and_revoked_approvals_do_not_pass (test_vad_gate.TrustedGate) ... ok
+test_git_object_fingerprint_matches_committed_worktree (test_vad_gate.TrustedGate) ... ok
+test_local_forged_approval_is_not_authentication (test_vad_gate.TrustedGate) ... ok
+test_mismatched_or_unavailable_graphql_evidence_fails_closed (test_vad_gate.TrustedGate) ... ok
+test_missing_permission_does_not_authorize_and_api_errors_block (test_vad_gate.TrustedGate) ... ok
+test_permission_errors_and_head_races_fail_closed (test_vad_gate.TrustedGate) ... ok
+test_same_second_edit_is_rejected_using_server_edit_history (test_vad_gate.TrustedGate) ... ok
+test_symlinked_records_and_submodules_are_rejected (test_vad_gate.TrustedGate) ... ok
+test_wrong_identity_role_binding_and_head_are_rejected (test_vad_gate.TrustedGate) ... ok
+
+----------------------------------------------------------------------
+Ran 49 tests in 59.158s
+
+OK

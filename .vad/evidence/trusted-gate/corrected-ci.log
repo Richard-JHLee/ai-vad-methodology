@@ -1,0 +1,545 @@
+tests (3.9)	Set up job	﻿2026-12-10T06:51:57.5135903Z Current runner version: '2.338.2'
+tests (3.9)	Set up job	2026-12-10T06:51:57.5161526Z ##[group]Runner Image Provisioner
+tests (3.9)	Set up job	2026-12-10T06:51:57.5162403Z Hosted Compute Agent
+tests (3.9)	Set up job	2026-12-10T06:51:57.5162938Z Version: 20261111.635
+tests (3.9)	Set up job	2026-12-10T06:51:57.5163637Z Commit: b8a594ea514ff44cadb5342986c68b1eac6e22ed
+tests (3.9)	Set up job	2026-12-10T06:51:57.5164383Z Build Date: 2026-11-11T01:49:01Z
+tests (3.9)	Set up job	2026-12-10T06:51:57.5165065Z Worker ID: {9a9cb57d-db4e-4bf3-9360-6f46b4c5b6b5}
+tests (3.9)	Set up job	2026-12-10T06:51:57.5165757Z Region: us-east-1
+tests (3.9)	Set up job	2026-12-10T06:51:57.5166298Z Cloud: AWS
+tests (3.9)	Set up job	2026-12-10T06:51:57.5167069Z ##[endgroup]
+tests (3.9)	Set up job	2026-12-10T06:51:57.5168862Z ##[group]Operating System
+tests (3.9)	Set up job	2026-12-10T06:51:57.5169490Z Ubuntu
+tests (3.9)	Set up job	2026-12-10T06:51:57.5169972Z 24.04.5
+tests (3.9)	Set up job	2026-12-10T06:51:57.5170469Z LTS
+tests (3.9)	Set up job	2026-12-10T06:51:57.5170976Z ##[endgroup]
+tests (3.9)	Set up job	2026-12-10T06:51:57.5171505Z ##[group]Runner Image
+tests (3.9)	Set up job	2026-12-10T06:51:57.5172105Z Image: ubuntu-24.04
+tests (3.9)	Set up job	2026-12-10T06:51:57.5172653Z Version: 20261129.29.1
+tests (3.9)	Set up job	2026-12-10T06:51:57.5173674Z Included Software: https://github.com/actions/runner-images/blob/ubuntu24/20261129.29/images/ubuntu/Ubuntu2404-Readme.md
+tests (3.9)	Set up job	2026-12-10T06:51:57.5175445Z Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu24%2F20261129.29
+tests (3.9)	Set up job	2026-12-10T06:51:57.5176418Z ##[endgroup]
+tests (3.9)	Set up job	2026-12-10T06:51:57.5177808Z ##[group]GITHUB_TOKEN Permissions
+tests (3.9)	Set up job	2026-12-10T06:51:57.5179955Z Contents: read
+tests (3.9)	Set up job	2026-12-10T06:51:57.5180500Z Metadata: read
+tests (3.9)	Set up job	2026-12-10T06:51:57.5181076Z ##[endgroup]
+tests (3.9)	Set up job	2026-12-10T06:51:57.5183187Z Secret source: Actions
+tests (3.9)	Set up job	2026-12-10T06:51:57.5184147Z Cache mode: write
+tests (3.9)	Set up job	2026-12-10T06:51:57.5184810Z Prepare workflow directory
+tests (3.9)	Set up job	2026-12-10T06:51:57.5564024Z Prepare all required actions
+tests (3.9)	Set up job	2026-12-10T06:51:57.5637122Z Getting action download info
+tests (3.9)	Set up job	2026-12-10T06:51:57.8327656Z Download action repository 'actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1' (SHA:3d3c42e5aac5ba805825da76410c181273ba90b1)
+tests (3.9)	Set up job	2026-12-10T06:51:59.3605712Z Download action repository 'actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0' (SHA:6d4fd22b20465ccc0f7354476588e8df7c9ca0e0)
+tests (3.9)	Set up job	2026-12-10T06:51:59.6241655Z Complete job name: tests (3.9)
+tests (3.9)	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	﻿2026-12-10T06:51:59.6941404Z ##[group]Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+tests (3.9)	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-10T06:51:59.6942338Z with:
+tests (3.9)	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-10T06:51:59.6942752Z   persist-credentials: false
+tests (3.9)	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-10T06:51:59.6943314Z   repository: Richard-JHLee/ai-vad-methodology
+tests (3.9)	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-10T06:51:59.6947051Z   token: ***
+tests (3.9)	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-10T06:51:59.6947516Z   ssh-strict: true
+tests (3.9)	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-10T06:51:59.6947994Z   ssh-user: git
+tests (3.9)	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-10T06:51:59.6948395Z   clean: true
+tests (3.9)	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-10T06:51:59.6948844Z   sparse-checkout-cone-mode: true
+tests (3.9)	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-10T06:51:59.6949522Z   fetch-depth: 1
+tests (3.9)	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-10T06:51:59.6949934Z   fetch-tags: false
+tests (3.9)	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-10T06:51:59.6950379Z   show-progress: true
+tests (3.9)	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-10T06:51:59.6950802Z   lfs: false
+tests (3.9)	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-10T06:51:59.6951358Z   submodules: false
+tests (3.9)	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-10T06:51:59.6951799Z   set-safe-directory: true
+tests (3.9)	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-10T06:51:59.6952263Z   allow-unsafe-pr-checkout: false
+tests (3.9)	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-10T06:51:59.6952966Z env:
+tests (3.9)	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-10T06:51:59.6953376Z   PYTHONDONTWRITEBYTECODE: 1
+tests (3.9)	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-10T06:51:59.6953849Z ##[endgroup]
+tests (3.9)	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-10T06:52:01.4937056Z Syncing repository: Richard-JHLee/ai-vad-methodology
+tests (3.9)	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-10T06:52:01.4938850Z ##[group]Getting Git version info
+tests (3.9)	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-10T06:52:01.4939278Z Working directory is '/home/runner/work/ai-vad-methodology/ai-vad-methodology'
+tests (3.9)	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-10T06:52:01.4939965Z [command]/usr/bin/git version
+tests (3.9)	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-10T06:52:01.5466295Z git version 2.56.1
+tests (3.9)	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-10T06:52:01.5481441Z ##[endgroup]
+tests (3.9)	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-10T06:52:01.5492747Z Temporarily overriding HOME='/home/runner/work/_temp/6f0cda6a-3ca0-411f-8b19-a233932845c5' before making global git config changes
+tests (3.9)	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-10T06:52:01.5493835Z Adding repository directory to the temporary git global config as a safe directory
+tests (3.9)	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-10T06:52:01.5502015Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/ai-vad-methodology/ai-vad-methodology
+tests (3.9)	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-10T06:52:01.5892945Z Deleting the contents of '/home/runner/work/ai-vad-methodology/ai-vad-methodology'
+tests (3.9)	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-10T06:52:01.5897794Z ##[group]Determining repository object format
+tests (3.9)	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-10T06:52:01.5898935Z ##[endgroup]
+tests (3.9)	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-10T06:52:01.5899614Z ##[group]Initializing the repository
+tests (3.9)	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-10T06:52:01.5900322Z [command]/usr/bin/git init /home/runner/work/ai-vad-methodology/ai-vad-methodology
+tests (3.9)	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-10T06:52:01.6112593Z hint: Using 'master' as the name for the initial branch. This default branch name
+tests (3.9)	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-10T06:52:01.6113226Z hint: will change to "main" in Git 3.0. To configure the initial branch name
+tests (3.9)	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-10T06:52:01.6113689Z hint: to use in all of your new repositories, which will suppress this warning,
+tests (3.9)	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-10T06:52:01.6114282Z hint: call:
+tests (3.9)	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-10T06:52:01.6114553Z hint:
+tests (3.9)	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-10T06:52:01.6114900Z hint: 	git config --global init.defaultBranch <name>
+tests (3.9)	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-10T06:52:01.6115221Z hint:
+tests (3.9)	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-10T06:52:01.6115888Z hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+tests (3.9)	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-10T06:52:01.6116400Z hint: 'development'. The just-created branch can be renamed via this command:
+tests (3.9)	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-10T06:52:01.6116962Z hint:
+tests (3.9)	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-10T06:52:01.6117249Z hint: 	git branch -m <name>
+tests (3.9)	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-10T06:52:01.6117595Z hint:
+tests (3.9)	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-10T06:52:01.6117975Z hint: Disable this message with "git config set advice.defaultBranchName false"
+tests (3.9)	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-10T06:52:01.6136202Z Initialized empty Git repository in /home/runner/work/ai-vad-methodology/ai-vad-methodology/.git/
+tests (3.9)	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-10T06:52:01.6144437Z [command]/usr/bin/git remote add origin https://github.com/Richard-JHLee/ai-vad-methodology
+tests (3.9)	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-10T06:52:01.6212186Z ##[endgroup]
+tests (3.9)	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-10T06:52:01.6212749Z ##[group]Disabling automatic garbage collection
+tests (3.9)	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-10T06:52:01.6214846Z [command]/usr/bin/git config --local gc.auto 0
+tests (3.9)	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-10T06:52:01.6238917Z ##[endgroup]
+tests (3.9)	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-10T06:52:01.6239965Z ##[group]Setting up auth
+tests (3.9)	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-10T06:52:01.6240534Z Removing SSH command configuration
+tests (3.9)	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-10T06:52:01.6243233Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+tests (3.9)	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-10T06:52:01.6273986Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+tests (3.9)	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-10T06:52:01.7943888Z Removing HTTP extra header
+tests (3.9)	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-10T06:52:01.7948767Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+tests (3.9)	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-10T06:52:01.7978557Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+tests (3.9)	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-10T06:52:01.8125678Z Removing includeIf entries pointing to credentials config files
+tests (3.9)	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-10T06:52:01.8129991Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+tests (3.9)	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-10T06:52:01.8153090Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+tests (3.9)	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-10T06:52:01.8300199Z [command]/usr/bin/git config --file /home/runner/work/_temp/git-credentials-730b0f6d-6fee-4125-bf96-45ef8a491f6c.config http.https://github.com/.extraheader AUTHORIZATION: basic ***
+tests (3.9)	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-10T06:52:01.8328133Z [command]/usr/bin/git config --local includeIf.gitdir:/home/runner/work/ai-vad-methodology/ai-vad-methodology/.git.path /home/runner/work/_temp/git-credentials-730b0f6d-6fee-4125-bf96-45ef8a491f6c.config
+tests (3.9)	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-10T06:52:01.8350647Z [command]/usr/bin/git config --local includeIf.gitdir:/home/runner/work/ai-vad-methodology/ai-vad-methodology/.git/worktrees/*.path /home/runner/work/_temp/git-credentials-730b0f6d-6fee-4125-bf96-45ef8a491f6c.config
+tests (3.9)	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-10T06:52:01.8373058Z [command]/usr/bin/git config --local includeIf.gitdir:/github/workspace/.git.path /github/runner_temp/git-credentials-730b0f6d-6fee-4125-bf96-45ef8a491f6c.config
+tests (3.9)	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-10T06:52:01.8395032Z [command]/usr/bin/git config --local includeIf.gitdir:/github/workspace/.git/worktrees/*.path /github/runner_temp/git-credentials-730b0f6d-6fee-4125-bf96-45ef8a491f6c.config
+tests (3.9)	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-10T06:52:01.8415148Z ##[endgroup]
+tests (3.9)	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-10T06:52:01.8415641Z ##[group]Fetching the repository
+tests (3.9)	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-10T06:52:01.8420054Z [command]/usr/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --depth=1 origin +39320dca493f8dc3069cf617cb5224694051cbe1:refs/remotes/pull/6/merge
+tests (3.9)	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-10T06:52:02.2121155Z From https://github.com/Richard-JHLee/ai-vad-methodology
+tests (3.9)	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-10T06:52:02.2121747Z  * [new ref]         39320dca493f8dc3069cf617cb5224694051cbe1 -> pull/6/merge
+tests (3.9)	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-10T06:52:02.2124382Z ##[endgroup]
+tests (3.9)	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-10T06:52:02.2124854Z ##[group]Determining the checkout info
+tests (3.9)	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-10T06:52:02.2125391Z ##[endgroup]
+tests (3.9)	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-10T06:52:02.2130645Z [command]/usr/bin/git sparse-checkout disable
+tests (3.9)	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-10T06:52:02.2200963Z [command]/usr/bin/git config --local --unset-all extensions.worktreeConfig
+tests (3.9)	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-10T06:52:02.2222846Z ##[group]Checking out the ref
+tests (3.9)	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-10T06:52:02.2225677Z [command]/usr/bin/git checkout --progress --force refs/remotes/pull/6/merge
+tests (3.9)	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-10T06:52:02.2290646Z Note: switching to 'refs/remotes/pull/6/merge'.
+tests (3.9)	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-10T06:52:02.2290934Z 
+tests (3.9)	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-10T06:52:02.2291180Z You are in 'detached HEAD' state. You can look around, make experimental
+tests (3.9)	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-10T06:52:02.2291876Z changes and commit them, and you can discard any commits you make in this
+tests (3.9)	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-10T06:52:02.2292283Z state without impacting any branches by switching back to a branch.
+tests (3.9)	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-10T06:52:02.2292511Z 
+tests (3.9)	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-10T06:52:02.2292735Z If you want to create a new branch to retain commits you create, you may
+tests (3.9)	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-10T06:52:02.2293117Z do so (now or later) by using -c with the switch command. Example:
+tests (3.9)	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-10T06:52:02.2293318Z 
+tests (3.9)	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-10T06:52:02.2293438Z   git switch -c <new-branch-name>
+tests (3.9)	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-10T06:52:02.2293616Z 
+tests (3.9)	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-10T06:52:02.2293751Z Or undo this operation with:
+tests (3.9)	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-10T06:52:02.2293935Z 
+tests (3.9)	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-10T06:52:02.2294018Z   git switch -
+tests (3.9)	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-10T06:52:02.2294166Z 
+tests (3.9)	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-10T06:52:02.2294377Z Turn off this advice by setting config variable advice.detachedHead to false
+tests (3.9)	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-10T06:52:02.2294652Z 
+tests (3.9)	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-10T06:52:02.2294935Z HEAD is now at 39320dc Merge a658e88ae6942f72dd768b1410fbbaa4995cf0fb into e047704018757c46b99381a1ef644239045c2e07
+tests (3.9)	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-10T06:52:02.2301641Z ##[endgroup]
+tests (3.9)	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-10T06:52:02.2343594Z [command]/usr/bin/git log -1 --format=%H
+tests (3.9)	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-10T06:52:02.2357224Z 39320dca493f8dc3069cf617cb5224694051cbe1
+tests (3.9)	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-10T06:52:02.2362865Z ##[group]Removing auth
+tests (3.9)	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-10T06:52:02.2363353Z Removing SSH command configuration
+tests (3.9)	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-10T06:52:02.2365356Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+tests (3.9)	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-10T06:52:02.2387160Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+tests (3.9)	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-10T06:52:02.2539351Z Removing HTTP extra header
+tests (3.9)	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-10T06:52:02.2541545Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+tests (3.9)	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-10T06:52:02.2564727Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+tests (3.9)	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-10T06:52:02.2709871Z Removing includeIf entries pointing to credentials config files
+tests (3.9)	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-10T06:52:02.2712604Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+tests (3.9)	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-10T06:52:02.2736031Z includeif.gitdir:/home/runner/work/ai-vad-methodology/ai-vad-methodology/.git.path
+tests (3.9)	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-10T06:52:02.2736572Z includeif.gitdir:/home/runner/work/ai-vad-methodology/ai-vad-methodology/.git/worktrees/*.path
+tests (3.9)	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-10T06:52:02.2737157Z includeif.gitdir:/github/workspace/.git.path
+tests (3.9)	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-10T06:52:02.2737542Z includeif.gitdir:/github/workspace/.git/worktrees/*.path
+tests (3.9)	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-10T06:52:02.2741575Z [command]/usr/bin/git config --local --get-all includeif.gitdir:/home/runner/work/ai-vad-methodology/ai-vad-methodology/.git.path
+tests (3.9)	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-10T06:52:02.2760342Z /home/runner/work/_temp/git-credentials-730b0f6d-6fee-4125-bf96-45ef8a491f6c.config
+tests (3.9)	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-10T06:52:02.2768419Z [command]/usr/bin/git config --local --unset includeif.gitdir:/home/runner/work/ai-vad-methodology/ai-vad-methodology/.git.path \/home\/runner\/work\/_temp\/git\-credentials\-730b0f6d\-6fee\-4125\-bf96\-45ef8a491f6c\.config
+tests (3.9)	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-10T06:52:02.2797997Z [command]/usr/bin/git config --local --get-all includeif.gitdir:/home/runner/work/ai-vad-methodology/ai-vad-methodology/.git/worktrees/*.path
+tests (3.9)	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-10T06:52:02.2816222Z /home/runner/work/_temp/git-credentials-730b0f6d-6fee-4125-bf96-45ef8a491f6c.config
+tests (3.9)	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-10T06:52:02.2822040Z [command]/usr/bin/git config --local --unset includeif.gitdir:/home/runner/work/ai-vad-methodology/ai-vad-methodology/.git/worktrees/*.path \/home\/runner\/work\/_temp\/git\-credentials\-730b0f6d\-6fee\-4125\-bf96\-45ef8a491f6c\.config
+tests (3.9)	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-10T06:52:02.2846200Z [command]/usr/bin/git config --local --get-all includeif.gitdir:/github/workspace/.git.path
+tests (3.9)	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-10T06:52:02.2863788Z /github/runner_temp/git-credentials-730b0f6d-6fee-4125-bf96-45ef8a491f6c.config
+tests (3.9)	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-10T06:52:02.2868275Z [command]/usr/bin/git config --local --unset includeif.gitdir:/github/workspace/.git.path \/github\/runner_temp\/git\-credentials\-730b0f6d\-6fee\-4125\-bf96\-45ef8a491f6c\.config
+tests (3.9)	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-10T06:52:02.2892431Z [command]/usr/bin/git config --local --get-all includeif.gitdir:/github/workspace/.git/worktrees/*.path
+tests (3.9)	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-10T06:52:02.2918929Z /github/runner_temp/git-credentials-730b0f6d-6fee-4125-bf96-45ef8a491f6c.config
+tests (3.9)	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-10T06:52:02.2923169Z [command]/usr/bin/git config --local --unset includeif.gitdir:/github/workspace/.git/worktrees/*.path \/github\/runner_temp\/git\-credentials\-730b0f6d\-6fee\-4125\-bf96\-45ef8a491f6c\.config
+tests (3.9)	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-10T06:52:02.2946506Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+tests (3.9)	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-10T06:52:02.3090903Z Removing credentials config '/home/runner/work/_temp/git-credentials-730b0f6d-6fee-4125-bf96-45ef8a491f6c.config'
+tests (3.9)	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-10T06:52:02.3096665Z ##[endgroup]
+tests (3.9)	Run actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0	﻿2026-12-10T06:52:02.3299768Z ##[group]Run actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0
+tests (3.9)	Run actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0	2026-12-10T06:52:02.3300144Z with:
+tests (3.9)	Run actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0	2026-12-10T06:52:02.3300376Z   python-version: 3.9
+tests (3.9)	Run actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0	2026-12-10T06:52:02.3300603Z   check-latest: false
+tests (3.9)	Run actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0	2026-12-10T06:52:02.3302647Z   token: ***
+tests (3.9)	Run actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0	2026-12-10T06:52:02.3302954Z   mirror: https://raw.githubusercontent.com/actions/python-versions/main
+tests (3.9)	Run actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0	2026-12-10T06:52:02.3303302Z   update-environment: true
+tests (3.9)	Run actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0	2026-12-10T06:52:02.3303559Z   allow-prereleases: false
+tests (3.9)	Run actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0	2026-12-10T06:52:02.3303810Z   freethreaded: false
+tests (3.9)	Run actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0	2026-12-10T06:52:02.3304011Z env:
+tests (3.9)	Run actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0	2026-12-10T06:52:02.3304269Z   PYTHONDONTWRITEBYTECODE: 1
+tests (3.9)	Run actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0	2026-12-10T06:52:02.3304506Z ##[endgroup]
+tests (3.9)	Run actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0	2026-12-10T06:52:02.4200902Z ##[group]Installed versions
+tests (3.9)	Run actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0	2026-12-10T06:52:02.6333434Z Version 3.9 was not found in the local cache
+tests (3.9)	Run actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0	2026-12-10T06:52:03.1981382Z Version 3.9 is available for downloading
+tests (3.9)	Run actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0	2026-12-10T06:52:03.1982125Z Download from "https://github.com/actions/python-versions/releases/download/3.9.25-19039189640/python-3.9.25-linux-24.04-x64.tar.gz"
+tests (3.9)	Run actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0	2026-12-10T06:52:03.6618398Z Extract downloaded archive
+tests (3.9)	Run actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0	2026-12-10T06:52:03.6722455Z [command]/usr/bin/tar xz --warning=no-unknown-keyword --overwrite -C /home/runner/work/_temp/68d7b11f-0e9e-4d3a-b44c-fb3367e1a069 -f /home/runner/work/_temp/bc9466b0-491c-4fa1-aca8-0efcc89e3902
+tests (3.9)	Run actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0	2026-12-10T06:52:04.8792664Z Execute installation script
+tests (3.9)	Run actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0	2026-12-10T06:52:04.8866201Z Check if Python hostedtoolcache folder exist...
+tests (3.9)	Run actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0	2026-12-10T06:52:04.8870394Z Create Python 3.9.25 folder
+tests (3.9)	Run actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0	2026-12-10T06:52:04.8875023Z Copy Python binaries to hostedtoolcache folder
+tests (3.9)	Run actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0	2026-12-10T06:52:05.0750792Z Create additional symlinks (Required for the UsePythonVersion Azure Pipelines task and the setup-python GitHub Action)
+tests (3.9)	Run actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0	2026-12-10T06:52:05.0780265Z Upgrading pip...
+tests (3.9)	Run actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0	2026-12-10T06:52:07.0782519Z Looking in links: /tmp/tmpm0t6d7bb
+tests (3.9)	Run actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0	2026-12-10T06:52:07.0783784Z Requirement already satisfied: setuptools in /opt/hostedtoolcache/Python/3.9.25/x64/lib/python3.9/site-packages (79.0.1)
+tests (3.9)	Run actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0	2026-12-10T06:52:07.0786745Z Requirement already satisfied: pip in /opt/hostedtoolcache/Python/3.9.25/x64/lib/python3.9/site-packages (23.0.1)
+tests (3.9)	Run actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0	2026-12-10T06:52:08.6420447Z Collecting pip
+tests (3.9)	Run actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0	2026-12-10T06:52:08.6705284Z Downloading pip-26.0.1-py3-none-any.whl (1.8 MB)
+tests (3.9)	Run actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0	2026-12-10T06:52:08.7217902Z ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1.8/1.8 MB 36.3 MB/s eta 0:00:00
+tests (3.9)	Run actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0	2026-12-10T06:52:08.7218383Z 
+tests (3.9)	Run actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0	2026-12-10T06:52:08.7599253Z Installing collected packages: pip
+tests (3.9)	Run actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0	2026-12-10T06:52:08.7599879Z Attempting uninstall: pip
+tests (3.9)	Run actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0	2026-12-10T06:52:08.7602783Z Found existing installation: pip 23.0.1
+tests (3.9)	Run actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0	2026-12-10T06:52:08.8406049Z Uninstalling pip-23.0.1:
+tests (3.9)	Run actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0	2026-12-10T06:52:08.8446144Z Successfully uninstalled pip-23.0.1
+tests (3.9)	Run actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0	2026-12-10T06:52:09.3504713Z Successfully installed pip-26.0.1
+tests (3.9)	Run actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0	2026-12-10T06:52:09.4081781Z Create complete file
+tests (3.9)	Run actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0	2026-12-10T06:52:09.4113931Z Successfully set up CPython (3.9.25)
+tests (3.9)	Run actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0	2026-12-10T06:52:09.4115026Z ##[endgroup]
+tests (3.9)	CLI integration tests	﻿2026-12-10T06:52:09.4226150Z ##[group]Run python3 -m unittest discover -s tests -v
+tests (3.9)	CLI integration tests	2026-12-10T06:52:09.4226613Z [36;1mpython3 -m unittest discover -s tests -v[0m
+tests (3.9)	CLI integration tests	2026-12-10T06:52:09.8750772Z shell: /usr/bin/bash -e {0}
+tests (3.9)	CLI integration tests	2026-12-10T06:52:09.8751150Z env:
+tests (3.9)	CLI integration tests	2026-12-10T06:52:09.8751599Z   PYTHONDONTWRITEBYTECODE: 1
+tests (3.9)	CLI integration tests	2026-12-10T06:52:09.8751946Z   pythonLocation: /opt/hostedtoolcache/Python/3.9.25/x64
+tests (3.9)	CLI integration tests	2026-12-10T06:52:09.8752341Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.9.25/x64/lib/pkgconfig
+tests (3.9)	CLI integration tests	2026-12-10T06:52:09.8752724Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.9.25/x64
+tests (3.9)	CLI integration tests	2026-12-10T06:52:09.8753063Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.9.25/x64
+tests (3.9)	CLI integration tests	2026-12-10T06:52:09.8753417Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.9.25/x64
+tests (3.9)	CLI integration tests	2026-12-10T06:52:09.8753775Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.9.25/x64/lib
+tests (3.9)	CLI integration tests	2026-12-10T06:52:09.8754098Z ##[endgroup]
+tests (3.9)	CLI integration tests	2026-12-10T06:52:12.5364307Z test_all_result_states (test_vad.VadCLI) ... ok
+tests (3.9)	CLI integration tests	2026-12-10T06:52:12.6896882Z test_atomic_replace_failure_preserves_original_and_cleans_temporary (test_vad.VadCLI) ... ok
+tests (3.9)	CLI integration tests	2026-12-10T06:52:13.4142804Z test_blank_reasons_and_missing_attestation_are_rejected (test_vad.VadCLI) ... ok
+tests (3.9)	CLI integration tests	2026-12-10T06:52:13.5670825Z test_changes_directory_symlink_is_rejected (test_vad.VadCLI) ... ok
+tests (3.9)	CLI integration tests	2026-12-10T06:52:14.4243508Z test_check_distinguishes_input_errors_from_not_ready (test_vad.VadCLI) ... ok
+tests (3.9)	CLI integration tests	2026-12-10T06:52:15.4506999Z test_check_rejects_stale_source_and_plan (test_vad.VadCLI) ... ok
+tests (3.9)	CLI integration tests	2026-12-10T06:52:15.8900233Z test_check_rejects_storage_symlinks_and_unresolved_git_state (test_vad.VadCLI) ... ok
+tests (3.9)	CLI integration tests	2026-12-10T06:52:17.3468483Z test_check_requires_current_human_review_and_does_not_write (test_vad.VadCLI) ... ok
+tests (3.9)	CLI integration tests	2026-12-10T06:52:19.8223150Z test_check_returns_policy_failure_for_result_gaps_and_high_risk (test_vad.VadCLI) ... ok
+tests (3.9)	CLI integration tests	2026-12-10T06:52:19.8326626Z test_ci_selection_reads_pointer_and_rejects_invalid_values (test_vad.VadCLI) ... ok
+tests (3.9)	CLI integration tests	2026-12-10T06:52:19.8417591Z test_ci_selection_rejects_missing_file_and_symlinks (test_vad.VadCLI) ... ok
+tests (3.9)	CLI integration tests	2026-12-10T06:52:19.8507648Z test_ci_selection_validates_explicit_id_without_writing (test_vad.VadCLI) ... ok
+tests (3.9)	CLI integration tests	2026-12-10T06:52:21.6075623Z test_complete_flow_requires_human_review_and_preserves_history (test_vad.VadCLI) ... ok
+tests (3.9)	CLI integration tests	2026-12-10T06:52:22.8847687Z test_corrupt_and_unsupported_data_fail_without_overwriting (test_vad.VadCLI) ... ok
+tests (3.9)	CLI integration tests	2026-12-10T06:52:23.4643374Z test_draft_duplicate_and_no_data_loss (test_vad.VadCLI) ... ok
+tests (3.9)	CLI integration tests	2026-12-10T06:52:24.2015133Z test_high_and_critical_are_recordable_but_not_approvable (test_vad.VadCLI) ... ok
+tests (3.9)	CLI integration tests	2026-12-10T06:52:25.2166354Z test_identical_plan_import_preserves_current_approval (test_vad.VadCLI) ... ok
+tests (3.9)	CLI integration tests	2026-12-10T06:52:26.6423840Z test_invalid_plan_imports_preserve_record_bytes (test_vad.VadCLI) ... ok
+tests (3.9)	CLI integration tests	2026-12-10T06:52:27.9403675Z test_invalid_plan_shapes_fail_closed (test_vad.VadCLI) ... ok
+tests (3.9)	CLI integration tests	2026-12-10T06:52:28.2313824Z test_non_git_repository_and_missing_record_fail_cleanly (test_vad.VadCLI) ... ok
+tests (3.9)	CLI integration tests	2026-12-10T06:52:28.5269298Z test_plan_export_reads_draft_without_modifying_record (test_vad.VadCLI) ... ok
+tests (3.9)	CLI integration tests	2026-12-10T06:52:30.1202908Z test_plan_import_completes_draft_and_preserves_existing_history (test_vad.VadCLI) ... ok
+tests (3.9)	CLI integration tests	2026-12-10T06:52:30.6959494Z test_plan_import_respects_writer_lock_and_storage_symlinks (test_vad.VadCLI) ... ok
+tests (3.9)	CLI integration tests	2026-12-10T06:52:31.1327753Z test_record_symlink_and_existing_lock_preserve_data (test_vad.VadCLI) ... ok
+tests (3.9)	CLI integration tests	2026-12-10T06:52:31.4297515Z test_report_does_not_interpret_user_markdown (test_vad.VadCLI) ... ok
+tests (3.9)	CLI integration tests	2026-12-10T06:52:32.4817703Z test_report_explains_review_wait_and_stale_evidence_without_writing (test_vad.VadCLI) ... ok
+tests (3.9)	CLI integration tests	2026-12-10T06:52:32.9227691Z test_report_lists_draft_errors_and_keeps_untrusted_gaps_inert (test_vad.VadCLI) ... ok
+tests (3.9)	CLI integration tests	2026-12-10T06:52:33.5032860Z test_required_coverage_and_known_check_validation (test_vad.VadCLI) ... ok
+tests (3.9)	CLI integration tests	2026-12-10T06:52:34.5266485Z test_same_source_commit_and_vad_reports_do_not_invalidate_evidence (test_vad.VadCLI) ... ok
+tests (3.9)	CLI integration tests	2026-12-10T06:52:37.3430420Z test_source_and_plan_changes_invalidate_results (test_vad.VadCLI) ... ok
+tests (3.9)	CLI integration tests	2026-12-10T06:52:37.6392443Z test_storage_path_traversal_and_symlinks_are_rejected (test_vad.VadCLI) ... ok
+tests (3.9)	CLI integration tests	2026-12-10T06:52:38.0906514Z test_submodule_and_merge_conflicts_are_rejected (test_vad.VadCLI) ... ok
+tests (3.9)	CLI integration tests	2026-12-10T06:52:39.1151114Z test_untracked_files_deletions_and_executable_bit_change_context (test_vad.VadCLI) ... ok
+tests (3.9)	CLI integration tests	2026-12-10T06:52:39.1183928Z test_api_urls_do_not_add_a_root_trailing_slash (test_vad_gate.GitHubRequests) ... ok
+tests (3.9)	CLI integration tests	2026-12-10T06:52:39.1380759Z test_ambiguous_pr_head_is_rejected (test_vad_gate.TrustedGate) ... ok
+tests (3.9)	CLI integration tests	2026-12-10T06:52:39.1800524Z test_authenticated_admin_approves_exact_binding (test_vad_gate.TrustedGate) ... ok
+tests (3.9)	CLI integration tests	2026-12-10T06:52:39.2444600Z test_candidate_python_code_is_never_executed (test_vad_gate.TrustedGate) ... ok
+tests (3.9)	CLI integration tests	2026-12-10T06:52:39.3015667Z test_changed_record_cannot_reuse_approval (test_vad_gate.TrustedGate) ... ok
+tests (3.9)	CLI integration tests	2026-12-10T06:52:39.3580607Z test_critical_is_still_blocked_even_with_authentication (test_vad_gate.TrustedGate) ... ok
+tests (3.9)	CLI integration tests	2026-12-10T06:52:39.3997148Z test_current_maintainer_role_is_supported (test_vad_gate.TrustedGate) ... ok
+tests (3.9)	CLI integration tests	2026-12-10T06:52:39.4412012Z test_discovery_uses_verified_workflow_identity (test_vad_gate.TrustedGate) ... ok
+tests (3.9)	CLI integration tests	2026-12-10T06:52:39.5610326Z test_edited_deleted_and_revoked_approvals_do_not_pass (test_vad_gate.TrustedGate) ... ok
+tests (3.9)	CLI integration tests	2026-12-10T06:52:39.6164339Z test_git_object_fingerprint_matches_committed_worktree (test_vad_gate.TrustedGate) ... ok
+tests (3.9)	CLI integration tests	2026-12-10T06:52:39.6736191Z test_local_forged_approval_is_not_authentication (test_vad_gate.TrustedGate) ... ok
+tests (3.9)	CLI integration tests	2026-12-10T06:52:39.7489129Z test_mismatched_or_unavailable_graphql_evidence_fails_closed (test_vad_gate.TrustedGate) ... ok
+tests (3.9)	CLI integration tests	2026-12-10T06:52:39.7902825Z test_missing_permission_does_not_authorize_and_api_errors_block (test_vad_gate.TrustedGate) ... ok
+tests (3.9)	CLI integration tests	2026-12-10T06:52:39.8434377Z test_permission_errors_and_head_races_fail_closed (test_vad_gate.TrustedGate) ... ok
+tests (3.9)	CLI integration tests	2026-12-10T06:52:39.8847104Z test_same_second_edit_is_rejected_using_server_edit_history (test_vad_gate.TrustedGate) ... ok
+tests (3.9)	CLI integration tests	2026-12-10T06:52:39.9226010Z test_symlinked_records_and_submodules_are_rejected (test_vad_gate.TrustedGate) ... ok
+tests (3.9)	CLI integration tests	2026-12-10T06:52:40.0211600Z test_wrong_identity_role_binding_and_head_are_rejected (test_vad_gate.TrustedGate) ... ok
+tests (3.9)	CLI integration tests	2026-12-10T06:52:40.0212033Z 
+tests (3.9)	CLI integration tests	2026-12-10T06:52:40.0212248Z ----------------------------------------------------------------------
+tests (3.9)	CLI integration tests	2026-12-10T06:52:40.0212759Z Ran 50 tests in 29.833s
+tests (3.9)	CLI integration tests	2026-12-10T06:52:40.0212945Z 
+tests (3.9)	CLI integration tests	2026-12-10T06:52:40.0213147Z OK
+tests (3.9)	Post Run actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0	﻿2026-12-10T06:52:40.0450630Z Post job cleanup.
+tests (3.9)	Post Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	﻿2026-12-10T06:52:40.1429859Z Post job cleanup.
+tests (3.9)	Post Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-10T06:52:40.2138774Z [command]/usr/bin/git version
+tests (3.9)	Post Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-10T06:52:40.2159545Z git version 2.56.1
+tests (3.9)	Post Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-10T06:52:40.2182500Z Temporarily overriding HOME='/home/runner/work/_temp/24526f4f-315b-45d4-94b9-1e18af106622' before making global git config changes
+tests (3.9)	Post Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-10T06:52:40.2183542Z Adding repository directory to the temporary git global config as a safe directory
+tests (3.9)	Post Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-10T06:52:40.2186172Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/ai-vad-methodology/ai-vad-methodology
+tests (3.9)	Post Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-10T06:52:40.2210760Z Removing SSH command configuration
+tests (3.9)	Post Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-10T06:52:40.2215489Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+tests (3.9)	Post Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-10T06:52:40.2239057Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+tests (3.9)	Post Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-10T06:52:40.2394734Z Removing HTTP extra header
+tests (3.9)	Post Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-10T06:52:40.2398426Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+tests (3.9)	Post Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-10T06:52:40.2431621Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+tests (3.9)	Post Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-10T06:52:40.2612675Z Removing includeIf entries pointing to credentials config files
+tests (3.9)	Post Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-10T06:52:40.2617795Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+tests (3.9)	Post Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-10T06:52:40.2638318Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+tests (3.9)	Complete job	﻿2026-12-10T06:52:40.2939644Z Cleaning up orphan processes
+tests (3.13)	Set up job	﻿2026-12-10T06:51:57.7410818Z Current runner version: '2.338.2'
+tests (3.13)	Set up job	2026-12-10T06:51:57.7447104Z ##[group]Runner Image Provisioner
+tests (3.13)	Set up job	2026-12-10T06:51:57.7448422Z Hosted Compute Agent
+tests (3.13)	Set up job	2026-12-10T06:51:57.7449507Z Version: 20261111.635
+tests (3.13)	Set up job	2026-12-10T06:51:57.7450679Z Commit: b8a594ea514ff44cadb5342986c68b1eac6e22ed
+tests (3.13)	Set up job	2026-12-10T06:51:57.7452326Z Build Date: 2026-11-11T01:49:01Z
+tests (3.13)	Set up job	2026-12-10T06:51:57.7453454Z Worker ID: {75619259-c332-457e-a2b2-dc92bc027753}
+tests (3.13)	Set up job	2026-12-10T06:51:57.7454622Z Region: eastus
+tests (3.13)	Set up job	2026-12-10T06:51:57.7455686Z Cloud: Azure
+tests (3.13)	Set up job	2026-12-10T06:51:57.7456523Z ##[endgroup]
+tests (3.13)	Set up job	2026-12-10T06:51:57.7458900Z ##[group]Operating System
+tests (3.13)	Set up job	2026-12-10T06:51:57.7459928Z Ubuntu
+tests (3.13)	Set up job	2026-12-10T06:51:57.7460738Z 24.04.5
+tests (3.13)	Set up job	2026-12-10T06:51:57.7461932Z LTS
+tests (3.13)	Set up job	2026-12-10T06:51:57.7462800Z ##[endgroup]
+tests (3.13)	Set up job	2026-12-10T06:51:57.7463821Z ##[group]Runner Image
+tests (3.13)	Set up job	2026-12-10T06:51:57.7464853Z Image: ubuntu-24.04
+tests (3.13)	Set up job	2026-12-10T06:51:57.7465763Z Version: 20261129.29.1
+tests (3.13)	Set up job	2026-12-10T06:51:57.7467691Z Included Software: https://github.com/actions/runner-images/blob/ubuntu24/20261129.29/images/ubuntu/Ubuntu2404-Readme.md
+tests (3.13)	Set up job	2026-12-10T06:51:57.7470801Z Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu24%2F20261129.29
+tests (3.13)	Set up job	2026-12-10T06:51:57.7472887Z ##[endgroup]
+tests (3.13)	Set up job	2026-12-10T06:51:57.7474764Z ##[group]GITHUB_TOKEN Permissions
+tests (3.13)	Set up job	2026-12-10T06:51:57.7477553Z Contents: read
+tests (3.13)	Set up job	2026-12-10T06:51:57.7478714Z Metadata: read
+tests (3.13)	Set up job	2026-12-10T06:51:57.7479703Z ##[endgroup]
+tests (3.13)	Set up job	2026-12-10T06:51:57.7483635Z Secret source: Actions
+tests (3.13)	Set up job	2026-12-10T06:51:57.7485378Z Cache mode: write
+tests (3.13)	Set up job	2026-12-10T06:51:57.7486820Z Prepare workflow directory
+tests (3.13)	Set up job	2026-12-10T06:51:57.8055778Z Prepare all required actions
+tests (3.13)	Set up job	2026-12-10T06:51:57.8160141Z Getting action download info
+tests (3.13)	Set up job	2026-12-10T06:51:58.0934990Z Download action repository 'actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1' (SHA:3d3c42e5aac5ba805825da76410c181273ba90b1)
+tests (3.13)	Set up job	2026-12-10T06:51:58.2316906Z Download action repository 'actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0' (SHA:6d4fd22b20465ccc0f7354476588e8df7c9ca0e0)
+tests (3.13)	Set up job	2026-12-10T06:51:58.4177104Z Complete job name: tests (3.13)
+tests (3.13)	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	﻿2026-12-10T06:51:58.5094871Z ##[group]Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+tests (3.13)	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-10T06:51:58.5096097Z with:
+tests (3.13)	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-10T06:51:58.5096593Z   persist-credentials: false
+tests (3.13)	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-10T06:51:58.5097223Z   repository: Richard-JHLee/ai-vad-methodology
+tests (3.13)	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-10T06:51:58.5101373Z   token: ***
+tests (3.13)	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-10T06:51:58.5102078Z   ssh-strict: true
+tests (3.13)	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-10T06:51:58.5102573Z   ssh-user: git
+tests (3.13)	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-10T06:51:58.5103051Z   clean: true
+tests (3.13)	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-10T06:51:58.5103544Z   sparse-checkout-cone-mode: true
+tests (3.13)	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-10T06:51:58.5104113Z   fetch-depth: 1
+tests (3.13)	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-10T06:51:58.5104590Z   fetch-tags: false
+tests (3.13)	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-10T06:51:58.5105081Z   show-progress: true
+tests (3.13)	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-10T06:51:58.5105593Z   lfs: false
+tests (3.13)	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-10T06:51:58.5106055Z   submodules: false
+tests (3.13)	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-10T06:51:58.5106552Z   set-safe-directory: true
+tests (3.13)	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-10T06:51:58.5107247Z   allow-unsafe-pr-checkout: false
+tests (3.13)	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-10T06:51:58.5108117Z env:
+tests (3.13)	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-10T06:51:58.5108624Z   PYTHONDONTWRITEBYTECODE: 1
+tests (3.13)	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-10T06:51:58.5109173Z ##[endgroup]
+tests (3.13)	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-10T06:51:58.9498528Z Syncing repository: Richard-JHLee/ai-vad-methodology
+tests (3.13)	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-10T06:51:58.9502154Z ##[group]Getting Git version info
+tests (3.13)	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-10T06:51:58.9503749Z Working directory is '/home/runner/work/ai-vad-methodology/ai-vad-methodology'
+tests (3.13)	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-10T06:51:58.9505822Z [command]/usr/bin/git version
+tests (3.13)	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-10T06:51:58.9617167Z git version 2.56.1
+tests (3.13)	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-10T06:51:58.9641985Z ##[endgroup]
+tests (3.13)	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-10T06:51:58.9657944Z Temporarily overriding HOME='/home/runner/work/_temp/7e0598a2-a9bb-438b-956f-66cbeb538824' before making global git config changes
+tests (3.13)	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-10T06:51:58.9662933Z Adding repository directory to the temporary git global config as a safe directory
+tests (3.13)	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-10T06:51:58.9667136Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/ai-vad-methodology/ai-vad-methodology
+tests (3.13)	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-10T06:51:58.9732781Z Deleting the contents of '/home/runner/work/ai-vad-methodology/ai-vad-methodology'
+tests (3.13)	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-10T06:51:58.9737543Z ##[group]Determining repository object format
+tests (3.13)	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-10T06:51:58.9740426Z ##[endgroup]
+tests (3.13)	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-10T06:51:58.9742364Z ##[group]Initializing the repository
+tests (3.13)	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-10T06:51:58.9745861Z [command]/usr/bin/git init /home/runner/work/ai-vad-methodology/ai-vad-methodology
+tests (3.13)	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-10T06:51:58.9913482Z hint: Using 'master' as the name for the initial branch. This default branch name
+tests (3.13)	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-10T06:51:58.9916305Z hint: will change to "main" in Git 3.0. To configure the initial branch name
+tests (3.13)	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-10T06:51:58.9918596Z hint: to use in all of your new repositories, which will suppress this warning,
+tests (3.13)	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-10T06:51:58.9920130Z hint: call:
+tests (3.13)	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-10T06:51:58.9921153Z hint:
+tests (3.13)	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-10T06:51:58.9922960Z hint: 	git config --global init.defaultBranch <name>
+tests (3.13)	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-10T06:51:58.9924773Z hint:
+tests (3.13)	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-10T06:51:58.9926412Z hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+tests (3.13)	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-10T06:51:58.9929681Z hint: 'development'. The just-created branch can be renamed via this command:
+tests (3.13)	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-10T06:51:58.9932516Z hint:
+tests (3.13)	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-10T06:51:58.9933835Z hint: 	git branch -m <name>
+tests (3.13)	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-10T06:51:58.9935384Z hint:
+tests (3.13)	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-10T06:51:58.9937309Z hint: Disable this message with "git config set advice.defaultBranchName false"
+tests (3.13)	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-10T06:51:58.9941922Z Initialized empty Git repository in /home/runner/work/ai-vad-methodology/ai-vad-methodology/.git/
+tests (3.13)	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-10T06:51:58.9948129Z [command]/usr/bin/git remote add origin https://github.com/Richard-JHLee/ai-vad-methodology
+tests (3.13)	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-10T06:51:59.0034168Z ##[endgroup]
+tests (3.13)	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-10T06:51:59.0035671Z ##[group]Disabling automatic garbage collection
+tests (3.13)	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-10T06:51:59.0036852Z [command]/usr/bin/git config --local gc.auto 0
+tests (3.13)	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-10T06:51:59.0072420Z ##[endgroup]
+tests (3.13)	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-10T06:51:59.0074285Z ##[group]Setting up auth
+tests (3.13)	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-10T06:51:59.0075649Z Removing SSH command configuration
+tests (3.13)	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-10T06:51:59.0079933Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+tests (3.13)	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-10T06:51:59.0127127Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+tests (3.13)	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-10T06:51:59.0578218Z Removing HTTP extra header
+tests (3.13)	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-10T06:51:59.0586349Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+tests (3.13)	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-10T06:51:59.0635491Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+tests (3.13)	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-10T06:51:59.0885863Z Removing includeIf entries pointing to credentials config files
+tests (3.13)	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-10T06:51:59.0892307Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+tests (3.13)	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-10T06:51:59.0940286Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+tests (3.13)	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-10T06:51:59.1191973Z [command]/usr/bin/git config --file /home/runner/work/_temp/git-credentials-181fd8f7-1a83-4b11-8ffe-710124c59603.config http.https://github.com/.extraheader AUTHORIZATION: basic ***
+tests (3.13)	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-10T06:51:59.1247434Z [command]/usr/bin/git config --local includeIf.gitdir:/home/runner/work/ai-vad-methodology/ai-vad-methodology/.git.path /home/runner/work/_temp/git-credentials-181fd8f7-1a83-4b11-8ffe-710124c59603.config
+tests (3.13)	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-10T06:51:59.1293376Z [command]/usr/bin/git config --local includeIf.gitdir:/home/runner/work/ai-vad-methodology/ai-vad-methodology/.git/worktrees/*.path /home/runner/work/_temp/git-credentials-181fd8f7-1a83-4b11-8ffe-710124c59603.config
+tests (3.13)	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-10T06:51:59.1341594Z [command]/usr/bin/git config --local includeIf.gitdir:/github/workspace/.git.path /github/runner_temp/git-credentials-181fd8f7-1a83-4b11-8ffe-710124c59603.config
+tests (3.13)	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-10T06:51:59.1387662Z [command]/usr/bin/git config --local includeIf.gitdir:/github/workspace/.git/worktrees/*.path /github/runner_temp/git-credentials-181fd8f7-1a83-4b11-8ffe-710124c59603.config
+tests (3.13)	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-10T06:51:59.1430518Z ##[endgroup]
+tests (3.13)	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-10T06:51:59.1431613Z ##[group]Fetching the repository
+tests (3.13)	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-10T06:51:59.1438576Z [command]/usr/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --depth=1 origin +39320dca493f8dc3069cf617cb5224694051cbe1:refs/remotes/pull/6/merge
+tests (3.13)	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-10T06:51:59.3589302Z From https://github.com/Richard-JHLee/ai-vad-methodology
+tests (3.13)	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-10T06:51:59.3602326Z  * [new ref]         39320dca493f8dc3069cf617cb5224694051cbe1 -> pull/6/merge
+tests (3.13)	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-10T06:51:59.3607708Z ##[endgroup]
+tests (3.13)	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-10T06:51:59.3609777Z ##[group]Determining the checkout info
+tests (3.13)	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-10T06:51:59.3612261Z ##[endgroup]
+tests (3.13)	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-10T06:51:59.3613572Z [command]/usr/bin/git sparse-checkout disable
+tests (3.13)	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-10T06:51:59.3686093Z [command]/usr/bin/git config --local --unset-all extensions.worktreeConfig
+tests (3.13)	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-10T06:51:59.3732352Z ##[group]Checking out the ref
+tests (3.13)	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-10T06:51:59.3737424Z [command]/usr/bin/git checkout --progress --force refs/remotes/pull/6/merge
+tests (3.13)	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-10T06:51:59.3841350Z Note: switching to 'refs/remotes/pull/6/merge'.
+tests (3.13)	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-10T06:51:59.3842634Z 
+tests (3.13)	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-10T06:51:59.3843397Z You are in 'detached HEAD' state. You can look around, make experimental
+tests (3.13)	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-10T06:51:59.3845369Z changes and commit them, and you can discard any commits you make in this
+tests (3.13)	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-10T06:51:59.3847722Z state without impacting any branches by switching back to a branch.
+tests (3.13)	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-10T06:51:59.3849708Z 
+tests (3.13)	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-10T06:51:59.3850895Z If you want to create a new branch to retain commits you create, you may
+tests (3.13)	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-10T06:51:59.3854132Z do so (now or later) by using -c with the switch command. Example:
+tests (3.13)	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-10T06:51:59.3855957Z 
+tests (3.13)	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-10T06:51:59.3856715Z   git switch -c <new-branch-name>
+tests (3.13)	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-10T06:51:59.3857973Z 
+tests (3.13)	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-10T06:51:59.3858740Z Or undo this operation with:
+tests (3.13)	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-10T06:51:59.3859981Z 
+tests (3.13)	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-10T06:51:59.3860694Z   git switch -
+tests (3.13)	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-10T06:51:59.3861888Z 
+tests (3.13)	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-10T06:51:59.3863335Z Turn off this advice by setting config variable advice.detachedHead to false
+tests (3.13)	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-10T06:51:59.3865424Z 
+tests (3.13)	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-10T06:51:59.3867685Z HEAD is now at 39320dc Merge a658e88ae6942f72dd768b1410fbbaa4995cf0fb into e047704018757c46b99381a1ef644239045c2e07
+tests (3.13)	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-10T06:51:59.3875293Z ##[endgroup]
+tests (3.13)	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-10T06:51:59.3914223Z [command]/usr/bin/git log -1 --format=%H
+tests (3.13)	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-10T06:51:59.3952945Z 39320dca493f8dc3069cf617cb5224694051cbe1
+tests (3.13)	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-10T06:51:59.3963371Z ##[group]Removing auth
+tests (3.13)	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-10T06:51:59.3965342Z Removing SSH command configuration
+tests (3.13)	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-10T06:51:59.3968233Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+tests (3.13)	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-10T06:51:59.4010536Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+tests (3.13)	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-10T06:51:59.4255703Z Removing HTTP extra header
+tests (3.13)	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-10T06:51:59.4259234Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+tests (3.13)	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-10T06:51:59.4303557Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+tests (3.13)	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-10T06:51:59.4546560Z Removing includeIf entries pointing to credentials config files
+tests (3.13)	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-10T06:51:59.4550404Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+tests (3.13)	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-10T06:51:59.4592631Z includeif.gitdir:/home/runner/work/ai-vad-methodology/ai-vad-methodology/.git.path
+tests (3.13)	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-10T06:51:59.4598171Z includeif.gitdir:/home/runner/work/ai-vad-methodology/ai-vad-methodology/.git/worktrees/*.path
+tests (3.13)	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-10T06:51:59.4602420Z includeif.gitdir:/github/workspace/.git.path
+tests (3.13)	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-10T06:51:59.4605542Z includeif.gitdir:/github/workspace/.git/worktrees/*.path
+tests (3.13)	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-10T06:51:59.4614023Z [command]/usr/bin/git config --local --get-all includeif.gitdir:/home/runner/work/ai-vad-methodology/ai-vad-methodology/.git.path
+tests (3.13)	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-10T06:51:59.4640708Z /home/runner/work/_temp/git-credentials-181fd8f7-1a83-4b11-8ffe-710124c59603.config
+tests (3.13)	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-10T06:51:59.4666214Z [command]/usr/bin/git config --local --unset includeif.gitdir:/home/runner/work/ai-vad-methodology/ai-vad-methodology/.git.path \/home\/runner\/work\/_temp\/git\-credentials\-181fd8f7\-1a83\-4b11\-8ffe\-710124c59603\.config
+tests (3.13)	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-10T06:51:59.4727207Z [command]/usr/bin/git config --local --get-all includeif.gitdir:/home/runner/work/ai-vad-methodology/ai-vad-methodology/.git/worktrees/*.path
+tests (3.13)	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-10T06:51:59.4763146Z /home/runner/work/_temp/git-credentials-181fd8f7-1a83-4b11-8ffe-710124c59603.config
+tests (3.13)	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-10T06:51:59.4776644Z [command]/usr/bin/git config --local --unset includeif.gitdir:/home/runner/work/ai-vad-methodology/ai-vad-methodology/.git/worktrees/*.path \/home\/runner\/work\/_temp\/git\-credentials\-181fd8f7\-1a83\-4b11\-8ffe\-710124c59603\.config
+tests (3.13)	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-10T06:51:59.4822438Z [command]/usr/bin/git config --local --get-all includeif.gitdir:/github/workspace/.git.path
+tests (3.13)	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-10T06:51:59.4858680Z /github/runner_temp/git-credentials-181fd8f7-1a83-4b11-8ffe-710124c59603.config
+tests (3.13)	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-10T06:51:59.4870620Z [command]/usr/bin/git config --local --unset includeif.gitdir:/github/workspace/.git.path \/github\/runner_temp\/git\-credentials\-181fd8f7\-1a83\-4b11\-8ffe\-710124c59603\.config
+tests (3.13)	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-10T06:51:59.4916645Z [command]/usr/bin/git config --local --get-all includeif.gitdir:/github/workspace/.git/worktrees/*.path
+tests (3.13)	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-10T06:51:59.4954374Z /github/runner_temp/git-credentials-181fd8f7-1a83-4b11-8ffe-710124c59603.config
+tests (3.13)	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-10T06:51:59.4965416Z [command]/usr/bin/git config --local --unset includeif.gitdir:/github/workspace/.git/worktrees/*.path \/github\/runner_temp\/git\-credentials\-181fd8f7\-1a83\-4b11\-8ffe\-710124c59603\.config
+tests (3.13)	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-10T06:51:59.5012644Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+tests (3.13)	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-10T06:51:59.5255347Z Removing credentials config '/home/runner/work/_temp/git-credentials-181fd8f7-1a83-4b11-8ffe-710124c59603.config'
+tests (3.13)	Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-10T06:51:59.5264504Z ##[endgroup]
+tests (3.13)	Run actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0	﻿2026-12-10T06:51:59.5730556Z ##[group]Run actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0
+tests (3.13)	Run actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0	2026-12-10T06:51:59.5732377Z with:
+tests (3.13)	Run actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0	2026-12-10T06:51:59.5733206Z   python-version: 3.13
+tests (3.13)	Run actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0	2026-12-10T06:51:59.5734165Z   check-latest: false
+tests (3.13)	Run actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0	2026-12-10T06:51:59.5743205Z   token: ***
+tests (3.13)	Run actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0	2026-12-10T06:51:59.5744503Z   mirror: https://raw.githubusercontent.com/actions/python-versions/main
+tests (3.13)	Run actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0	2026-12-10T06:51:59.5746081Z   update-environment: true
+tests (3.13)	Run actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0	2026-12-10T06:51:59.5747118Z   allow-prereleases: false
+tests (3.13)	Run actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0	2026-12-10T06:51:59.5748112Z   freethreaded: false
+tests (3.13)	Run actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0	2026-12-10T06:51:59.5749022Z env:
+tests (3.13)	Run actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0	2026-12-10T06:51:59.5749860Z   PYTHONDONTWRITEBYTECODE: 1
+tests (3.13)	Run actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0	2026-12-10T06:51:59.5750880Z ##[endgroup]
+tests (3.13)	Run actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0	2026-12-10T06:51:59.6964185Z ##[group]Installed versions
+tests (3.13)	Run actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0	2026-12-10T06:51:59.7052996Z Successfully set up CPython (3.13.18)
+tests (3.13)	Run actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0	2026-12-10T06:51:59.7055245Z ##[endgroup]
+tests (3.13)	CLI integration tests	﻿2026-12-10T06:51:59.7280579Z ##[group]Run python3 -m unittest discover -s tests -v
+tests (3.13)	CLI integration tests	2026-12-10T06:51:59.7282947Z [36;1mpython3 -m unittest discover -s tests -v[0m
+tests (3.13)	CLI integration tests	2026-12-10T06:51:59.7365764Z shell: /usr/bin/bash -e {0}
+tests (3.13)	CLI integration tests	2026-12-10T06:51:59.7367384Z env:
+tests (3.13)	CLI integration tests	2026-12-10T06:51:59.7368736Z   PYTHONDONTWRITEBYTECODE: 1
+tests (3.13)	CLI integration tests	2026-12-10T06:51:59.7370771Z   pythonLocation: /opt/hostedtoolcache/Python/3.13.18/x64
+tests (3.13)	CLI integration tests	2026-12-10T06:51:59.7373697Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.13.18/x64/lib/pkgconfig
+tests (3.13)	CLI integration tests	2026-12-10T06:51:59.7376575Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.13.18/x64
+tests (3.13)	CLI integration tests	2026-12-10T06:51:59.7379142Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.13.18/x64
+tests (3.13)	CLI integration tests	2026-12-10T06:51:59.7381803Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.13.18/x64
+tests (3.13)	CLI integration tests	2026-12-10T06:51:59.7384434Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.13.18/x64/lib
+tests (3.13)	CLI integration tests	2026-12-10T06:51:59.7386364Z ##[endgroup]
+tests (3.13)	CLI integration tests	2026-12-10T06:52:01.0340213Z test_all_result_states (test_vad.VadCLI.test_all_result_states) ... ok
+tests (3.13)	CLI integration tests	2026-12-10T06:52:01.0982360Z test_atomic_replace_failure_preserves_original_and_cleans_temporary (test_vad.VadCLI.test_atomic_replace_failure_preserves_original_and_cleans_temporary) ... ok
+tests (3.13)	CLI integration tests	2026-12-10T06:52:01.3718837Z test_blank_reasons_and_missing_attestation_are_rejected (test_vad.VadCLI.test_blank_reasons_and_missing_attestation_are_rejected) ... ok
+tests (3.13)	CLI integration tests	2026-12-10T06:52:01.4348281Z test_changes_directory_symlink_is_rejected (test_vad.VadCLI.test_changes_directory_symlink_is_rejected) ... ok
+tests (3.13)	CLI integration tests	2026-12-10T06:52:01.7583555Z test_check_distinguishes_input_errors_from_not_ready (test_vad.VadCLI.test_check_distinguishes_input_errors_from_not_ready) ... ok
+tests (3.13)	CLI integration tests	2026-12-10T06:52:02.1650119Z test_check_rejects_stale_source_and_plan (test_vad.VadCLI.test_check_rejects_stale_source_and_plan) ... ok
+tests (3.13)	CLI integration tests	2026-12-10T06:52:02.3340493Z test_check_rejects_storage_symlinks_and_unresolved_git_state (test_vad.VadCLI.test_check_rejects_storage_symlinks_and_unresolved_git_state) ... ok
+tests (3.13)	CLI integration tests	2026-12-10T06:52:02.8787209Z test_check_requires_current_human_review_and_does_not_write (test_vad.VadCLI.test_check_requires_current_human_review_and_does_not_write) ... ok
+tests (3.13)	CLI integration tests	2026-12-10T06:52:03.8138251Z test_check_returns_policy_failure_for_result_gaps_and_high_risk (test_vad.VadCLI.test_check_returns_policy_failure_for_result_gaps_and_high_risk) ... ok
+tests (3.13)	CLI integration tests	2026-12-10T06:52:03.8273475Z test_ci_selection_reads_pointer_and_rejects_invalid_values (test_vad.VadCLI.test_ci_selection_reads_pointer_and_rejects_invalid_values) ... ok
+tests (3.13)	CLI integration tests	2026-12-10T06:52:03.8389541Z test_ci_selection_rejects_missing_file_and_symlinks (test_vad.VadCLI.test_ci_selection_rejects_missing_file_and_symlinks) ... ok
+tests (3.13)	CLI integration tests	2026-12-10T06:52:03.8508380Z test_ci_selection_validates_explicit_id_without_writing (test_vad.VadCLI.test_ci_selection_validates_explicit_id_without_writing) ... ok
+tests (3.13)	CLI integration tests	2026-12-10T06:52:04.5131546Z test_complete_flow_requires_human_review_and_preserves_history (test_vad.VadCLI.test_complete_flow_requires_human_review_and_preserves_history) ... ok
+tests (3.13)	CLI integration tests	2026-12-10T06:52:04.9771347Z test_corrupt_and_unsupported_data_fail_without_overwriting (test_vad.VadCLI.test_corrupt_and_unsupported_data_fail_without_overwriting) ... ok
+tests (3.13)	CLI integration tests	2026-12-10T06:52:05.1933887Z test_draft_duplicate_and_no_data_loss (test_vad.VadCLI.test_draft_duplicate_and_no_data_loss) ... ok
+tests (3.13)	CLI integration tests	2026-12-10T06:52:05.4820341Z test_high_and_critical_are_recordable_but_not_approvable (test_vad.VadCLI.test_high_and_critical_are_recordable_but_not_approvable) ... ok
+tests (3.13)	CLI integration tests	2026-12-10T06:52:05.8661362Z test_identical_plan_import_preserves_current_approval (test_vad.VadCLI.test_identical_plan_import_preserves_current_approval) ... ok
+tests (3.13)	CLI integration tests	2026-12-10T06:52:06.3965352Z test_invalid_plan_imports_preserve_record_bytes (test_vad.VadCLI.test_invalid_plan_imports_preserve_record_bytes) ... ok
+tests (3.13)	CLI integration tests	2026-12-10T06:52:06.8740647Z test_invalid_plan_shapes_fail_closed (test_vad.VadCLI.test_invalid_plan_shapes_fail_closed) ... ok
+tests (3.13)	CLI integration tests	2026-12-10T06:52:06.9871811Z test_non_git_repository_and_missing_record_fail_cleanly (test_vad.VadCLI.test_non_git_repository_and_missing_record_fail_cleanly) ... ok
+tests (3.13)	CLI integration tests	2026-12-10T06:52:07.1016788Z test_plan_export_reads_draft_without_modifying_record (test_vad.VadCLI.test_plan_export_reads_draft_without_modifying_record) ... ok
+tests (3.13)	CLI integration tests	2026-12-10T06:52:07.7026390Z test_plan_import_completes_draft_and_preserves_existing_history (test_vad.VadCLI.test_plan_import_completes_draft_and_preserves_existing_history) ... ok
+tests (3.13)	CLI integration tests	2026-12-10T06:52:07.9172898Z test_plan_import_respects_writer_lock_and_storage_symlinks (test_vad.VadCLI.test_plan_import_respects_writer_lock_and_storage_symlinks) ... ok
+tests (3.13)	CLI integration tests	2026-12-10T06:52:08.0834065Z test_record_symlink_and_existing_lock_preserve_data (test_vad.VadCLI.test_record_symlink_and_existing_lock_preserve_data) ... ok
+tests (3.13)	CLI integration tests	2026-12-10T06:52:08.2008006Z test_report_does_not_interpret_user_markdown (test_vad.VadCLI.test_report_does_not_interpret_user_markdown) ... ok
+tests (3.13)	CLI integration tests	2026-12-10T06:52:08.5883345Z test_report_explains_review_wait_and_stale_evidence_without_writing (test_vad.VadCLI.test_report_explains_review_wait_and_stale_evidence_without_writing) ... ok
+tests (3.13)	CLI integration tests	2026-12-10T06:52:08.7616975Z test_report_lists_draft_errors_and_keeps_untrusted_gaps_inert (test_vad.VadCLI.test_report_lists_draft_errors_and_keeps_untrusted_gaps_inert) ... ok
+tests (3.13)	CLI integration tests	2026-12-10T06:52:08.9877035Z test_required_coverage_and_known_check_validation (test_vad.VadCLI.test_required_coverage_and_known_check_validation) ... ok
+tests (3.13)	CLI integration tests	2026-12-10T06:52:09.3910058Z test_same_source_commit_and_vad_reports_do_not_invalidate_evidence (test_vad.VadCLI.test_same_source_commit_and_vad_reports_do_not_invalidate_evidence) ... ok
+tests (3.13)	CLI integration tests	2026-12-10T06:52:10.4493862Z test_source_and_plan_changes_invalidate_results (test_vad.VadCLI.test_source_and_plan_changes_invalidate_results) ... ok
+tests (3.13)	CLI integration tests	2026-12-10T06:52:10.5628231Z test_storage_path_traversal_and_symlinks_are_rejected (test_vad.VadCLI.test_storage_path_traversal_and_symlinks_are_rejected) ... ok
+tests (3.13)	CLI integration tests	2026-12-10T06:52:10.7403206Z test_submodule_and_merge_conflicts_are_rejected (test_vad.VadCLI.test_submodule_and_merge_conflicts_are_rejected) ... ok
+tests (3.13)	CLI integration tests	2026-12-10T06:52:11.1320386Z test_untracked_files_deletions_and_executable_bit_change_context (test_vad.VadCLI.test_untracked_files_deletions_and_executable_bit_change_context) ... ok
+tests (3.13)	CLI integration tests	2026-12-10T06:52:11.1342327Z test_api_urls_do_not_add_a_root_trailing_slash (test_vad_gate.GitHubRequests.test_api_urls_do_not_add_a_root_trailing_slash) ... ok
+tests (3.13)	CLI integration tests	2026-12-10T06:52:11.1574217Z test_ambiguous_pr_head_is_rejected (test_vad_gate.TrustedGate.test_ambiguous_pr_head_is_rejected) ... ok
+tests (3.13)	CLI integration tests	2026-12-10T06:52:11.2001121Z test_authenticated_admin_approves_exact_binding (test_vad_gate.TrustedGate.test_authenticated_admin_approves_exact_binding) ... ok
+tests (3.13)	CLI integration tests	2026-12-10T06:52:11.2625571Z test_candidate_python_code_is_never_executed (test_vad_gate.TrustedGate.test_candidate_python_code_is_never_executed) ... ok
+tests (3.13)	CLI integration tests	2026-12-10T06:52:11.3190408Z test_changed_record_cannot_reuse_approval (test_vad_gate.TrustedGate.test_changed_record_cannot_reuse_approval) ... ok
+tests (3.13)	CLI integration tests	2026-12-10T06:52:11.3777928Z test_critical_is_still_blocked_even_with_authentication (test_vad_gate.TrustedGate.test_critical_is_still_blocked_even_with_authentication) ... ok
+tests (3.13)	CLI integration tests	2026-12-10T06:52:11.4182277Z test_current_maintainer_role_is_supported (test_vad_gate.TrustedGate.test_current_maintainer_role_is_supported) ... ok
+tests (3.13)	CLI integration tests	2026-12-10T06:52:11.4582226Z test_discovery_uses_verified_workflow_identity (test_vad_gate.TrustedGate.test_discovery_uses_verified_workflow_identity) ... ok
+tests (3.13)	CLI integration tests	2026-12-10T06:52:11.5642885Z test_edited_deleted_and_revoked_approvals_do_not_pass (test_vad_gate.TrustedGate.test_edited_deleted_and_revoked_approvals_do_not_pass) ... ok
+tests (3.13)	CLI integration tests	2026-12-10T06:52:11.6167836Z test_git_object_fingerprint_matches_committed_worktree (test_vad_gate.TrustedGate.test_git_object_fingerprint_matches_committed_worktree) ... ok
+tests (3.13)	CLI integration tests	2026-12-10T06:52:11.6732763Z test_local_forged_approval_is_not_authentication (test_vad_gate.TrustedGate.test_local_forged_approval_is_not_authentication) ... ok
+tests (3.13)	CLI integration tests	2026-12-10T06:52:11.7426723Z test_mismatched_or_unavailable_graphql_evidence_fails_closed (test_vad_gate.TrustedGate.test_mismatched_or_unavailable_graphql_evidence_fails_closed) ... ok
+tests (3.13)	CLI integration tests	2026-12-10T06:52:11.7829169Z test_missing_permission_does_not_authorize_and_api_errors_block (test_vad_gate.TrustedGate.test_missing_permission_does_not_authorize_and_api_errors_block) ... ok
+tests (3.13)	CLI integration tests	2026-12-10T06:52:11.8325295Z test_permission_errors_and_head_races_fail_closed (test_vad_gate.TrustedGate.test_permission_errors_and_head_races_fail_closed) ... ok
+tests (3.13)	CLI integration tests	2026-12-10T06:52:11.8764562Z test_same_second_edit_is_rejected_using_server_edit_history (test_vad_gate.TrustedGate.test_same_second_edit_is_rejected_using_server_edit_history) ... ok
+tests (3.13)	CLI integration tests	2026-12-10T06:52:11.9198436Z test_symlinked_records_and_submodules_are_rejected (test_vad_gate.TrustedGate.test_symlinked_records_and_submodules_are_rejected) ... ok
+tests (3.13)	CLI integration tests	2026-12-10T06:52:12.0090815Z test_wrong_identity_role_binding_and_head_are_rejected (test_vad_gate.TrustedGate.test_wrong_identity_role_binding_and_head_are_rejected) ... ok
+tests (3.13)	CLI integration tests	2026-12-10T06:52:12.0092311Z 
+tests (3.13)	CLI integration tests	2026-12-10T06:52:12.0092587Z ----------------------------------------------------------------------
+tests (3.13)	CLI integration tests	2026-12-10T06:52:12.0093138Z Ran 50 tests in 11.858s
+tests (3.13)	CLI integration tests	2026-12-10T06:52:12.0093400Z 
+tests (3.13)	CLI integration tests	2026-12-10T06:52:12.0093522Z OK
+tests (3.13)	Post Run actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0	﻿2026-12-10T06:52:12.0395104Z Post job cleanup.
+tests (3.13)	Post Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	﻿2026-12-10T06:52:12.1873995Z Post job cleanup.
+tests (3.13)	Post Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-10T06:52:12.2803268Z [command]/usr/bin/git version
+tests (3.13)	Post Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-10T06:52:12.2862511Z git version 2.56.1
+tests (3.13)	Post Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-10T06:52:12.2902233Z Temporarily overriding HOME='/home/runner/work/_temp/77f2abc9-6410-441c-9f45-941672aeff8f' before making global git config changes
+tests (3.13)	Post Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-10T06:52:12.2903318Z Adding repository directory to the temporary git global config as a safe directory
+tests (3.13)	Post Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-10T06:52:12.2908761Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/ai-vad-methodology/ai-vad-methodology
+tests (3.13)	Post Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-10T06:52:12.2952463Z Removing SSH command configuration
+tests (3.13)	Post Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-10T06:52:12.2960419Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+tests (3.13)	Post Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-10T06:52:12.3003257Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+tests (3.13)	Post Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-10T06:52:12.3304645Z Removing HTTP extra header
+tests (3.13)	Post Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-10T06:52:12.3312097Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+tests (3.13)	Post Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-10T06:52:12.3380657Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+tests (3.13)	Post Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-10T06:52:12.3689175Z Removing includeIf entries pointing to credentials config files
+tests (3.13)	Post Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-10T06:52:12.3700313Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+tests (3.13)	Post Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1	2026-12-10T06:52:12.3797535Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+tests (3.13)	Complete job	﻿2026-12-10T06:52:12.4223121Z Cleaning up orphan processes

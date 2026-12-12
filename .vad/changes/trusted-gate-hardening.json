@@ -1,0 +1,102 @@
+{
+  "schema_version": 1,
+  "plan": {
+    "title": "Trusted PR checker and GitHub-authenticated approval",
+    "owner": "Richard Lee; fresh review required",
+    "risk": "High",
+    "purpose": "Stop candidate code and editable approval names from defining a protected PR decision. Bind a server-verified review to the exact PR head and evidence.",
+    "environment": "Local Python 3.9.6/macOS and GitHub Ubuntu 24.04 Python 3.9/3.13; public repository; trusted workflow uses contents/read, pull-requests/read, issues/read, actions/read and statuses/write only.",
+    "recovery": "Retain current required checks until trusted workflow activation and real PR validation succeed. Restore the saved protection policy if rollout fails. No operational server deployment, cherry-pick or record schema migration.",
+    "impact": {
+      "paths": "New trusted verifier -> Git object tree, existing digest/load/assess and GitHub API. Bootstrap PR check is read-only; default-branch workflow_run/issue_comment verifier becomes authoritative only after activation and protection update.",
+      "data": "Keep legacy records; ignore local approval JSON as authentication. Approval binds repository, PR, head, change ID, source/plan context and result digest. Receipts live in GitHub comments and CI artifacts.",
+      "permissions": "Only API-confirmed User accounts with current admin/maintain role can approve. No PR code, filters, hooks or artifacts execute in the status-writing job. Repository administrators/status writers remain trusted principals.",
+      "regression": "Local CLI behavior remains backward compatible; High is allowed only with authenticated external review in the new mode. Critical remains blocked. Existing Python required checks and administrator enforcement remain enabled."
+    },
+    "criteria": {
+      "T-1": "The authoritative checker comes from the default workflow commit and reads frozen candidate Git objects without executing candidate code.",
+      "T-2": "Forged local approvals, wrong actor/role, bots and mismatched review binding are rejected.",
+      "T-3": "Edits, deletions, revocations, record/source changes and head races invalidate approval or fail closed.",
+      "T-4": "Existing CLI tests and public workflows remain usable during a reviewed staged migration.",
+      "T-5": "Actual GitHub author identity, PR approval binding and trusted status provider are verified before enabling the new required context."
+    },
+    "checks": {
+      "security": {
+        "criteria": [
+          "T-1",
+          "T-2",
+          "T-3"
+        ],
+        "procedure": "Run security boundary tests covering Git snapshots, non-execution, identity/roles, changed evidence, revocation, races and API errors.",
+        "expected": "Security cases pass; no candidate execution or fallback to editable approval identity."
+      },
+      "regression": {
+        "criteria": [
+          "T-4"
+        ],
+        "procedure": "Run the full existing CLI suite because common assessment and workflow behavior change, then both GitHub Python matrix jobs.",
+        "expected": "Local compatibility and Python 3.9/3.13 checks pass."
+      },
+      "configuration": {
+        "criteria": [
+          "T-1",
+          "T-4"
+        ],
+        "procedure": "Validate workflow YAML, Python 3.9 syntax, Markdown references and no whitespace issues; inspect token scopes and default-branch ref pinning.",
+        "expected": "Configuration matches trust boundaries; prior required-check policy retained during bootstrap."
+      },
+      "github-binding": {
+        "criteria": [
+          "T-5"
+        ],
+        "procedure": "Before installation, verify actual PR head/binding and GitHub user permission metadata and the no-approval rejection. After installation, keep separate activation receipts for authenticated approval, default-branch execution and status-provider verification without rewriting the approved candidate.",
+        "expected": "Pre-installation API checks and no-approval rejection pass. Post-installation activation is not claimed complete until real workflow receipts are available; existing required checks remain in force meanwhile."
+      }
+    },
+    "agent_execution": {
+      "initiating_human": "User requested implementation of trusted checker and authenticated approval improvements",
+      "agent": "Codex; model identifier not recorded",
+      "approval": "No approval inherited from earlier commits. GitHub review evidence requires explicit human confirmation."
+    },
+    "next_gate": "Reviewed installation of the checker; activation remains a subsequent verified rollout step."
+  },
+  "results": [
+    {
+      "check": "security",
+      "state": "Pass",
+      "observed": "17 security boundary tests passed, including API URL regression, non-execution, identity/roles, same-second edits, deletion, revocation, stale binding and races.",
+      "evidence": ".vad/evidence/trusted-gate/security-tests.txt",
+      "context": "00e54b67325955b21a43bce8cf40b601afc51ccbe4a91cb15d10b1c1aca25f87",
+      "time": "2026-12-10T06:52:15.302612+00:00",
+      "head": "a658e88ae6942f72dd768b1410fbbaa4995cf0fb"
+    },
+    {
+      "check": "configuration",
+      "state": "Pass",
+      "observed": "Python 3.9 syntax, three workflow YAML files, 112 local Markdown links and diff checks pass. Trusted worker checks out github.workflow_sha only; candidate is fetched as bare objects. Read scopes and trusted-only status write inspected; existing protection unchanged.",
+      "evidence": ".vad/evidence/trusted-gate/configuration-checks.txt; .vad/evidence/trusted-gate/protection-before.json",
+      "context": "00e54b67325955b21a43bce8cf40b601afc51ccbe4a91cb15d10b1c1aca25f87",
+      "time": "2026-12-10T06:52:15.467951+00:00",
+      "head": "a658e88ae6942f72dd768b1410fbbaa4995cf0fb"
+    },
+    {
+      "check": "regression",
+      "state": "Pass",
+      "observed": "Local full 49-test baseline passed before URL regression test addition. Corrected source passed all 50 tests on both GitHub Python 3.9 and 3.13 in run 48490811050.",
+      "evidence": "https://github.com/Richard-JHLee/ai-vad-methodology/actions/runs/48490811050; .vad/evidence/trusted-gate/corrected-ci.json; .vad/evidence/trusted-gate/local-tests.txt",
+      "context": "00e54b67325955b21a43bce8cf40b601afc51ccbe4a91cb15d10b1c1aca25f87",
+      "time": "2026-12-10T06:53:11.505314+00:00",
+      "head": "a658e88ae6942f72dd768b1410fbbaa4995cf0fb"
+    },
+    {
+      "check": "github-binding",
+      "state": "Pass",
+      "observed": "Actual PR #6 report binds a658e88ae6942f72dd768b1410fbbaa4995cf0fb and rejects absent approval without API error. Actual Richard-JHLee User ID 3591589 has admin role. Pre-installation verification only: trusted default-branch activation, positive authenticated receipt and required-status provider remain rollout checks after human review and installation.",
+      "evidence": "https://github.com/Richard-JHLee/ai-vad-methodology/actions/runs/48490811176; .vad/evidence/trusted-gate/bootstrap-corrected/check.json; .vad/evidence/trusted-gate/github-identity.json",
+      "context": "00e54b67325955b21a43bce8cf40b601afc51ccbe4a91cb15d10b1c1aca25f87",
+      "time": "2026-12-10T06:53:11.670452+00:00",
+      "head": "a658e88ae6942f72dd768b1410fbbaa4995cf0fb"
+    }
+  ],
+  "approvals": []
+}
